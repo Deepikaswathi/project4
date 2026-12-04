@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Weather Dashboard</h1>
+            <p>Check real-time weather and 5-day forecasts</p>
+        </header>
+
+        <!-- Search Section -->
+        <section class="search-section">
+            <form id="form">
+                <input
+                    type="text"
+                    id="city"
+                    placeholder="Enter city name..."
+                    autocomplete="off"
+                    aria-label="Enter city name"
+                >
+                <button type="submit" id="searchBtn">
+                    Search
+                </button>
+            </form>
+
+            <p id="status" role="status" aria-live="polite"></p>
+        </section>
+
+        <!-- Current Weather -->
+        <section id="currentWeather" class="weather-card" hidden>
+            <h2 id="cityName"></h2>
+            <p id="currentDate"></p>
+
+            <div class="current-info">
+                <div class="weather-icon" id="currentIcon"></div>
+
+                <div>
+                    <h1 id="temperature"></h1>
+                    <p id="weatherDescription"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Five Day Forecast -->
+        <section id="forecastSection" hidden>
+            <h2>5-Day Weather Forecast</h2>
+            <div id="forecast" class="forecast-container"></div>
+        </section>
+
+        <footer>
+            <p>Powered by Open-Meteo Weather API</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
